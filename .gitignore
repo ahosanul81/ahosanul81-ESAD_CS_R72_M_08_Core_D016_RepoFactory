@@ -1,0 +1,14 @@
+
+# Visual Studio
+.vs/
+
+# Build output
+**/bin/
+**/obj/
+
+# Ignore wwwroot folders
+wwwroot/lib/
+wwwroot/Images/
+
+# Dependencies
+Dependencies/
